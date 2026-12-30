@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, Lean 4 companion library, or verification scripts, please cite this work as below. Code, Lean files, and scripts are licensed under MIT; manuscript text, PDF, figures, and documentation are licensed under CC BY 4.0 (see LICENSE and paper/LICENSE.md)."
+type: software
+title: "The Chromatic Number of Dense Random Graphs: Packing Transitions and Exact Formulas"
+version: "1.0.0"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Kurz"
+    given-names: "James"
+    affiliation: "Independent Researcher"
+    email: "james.kurz@gmail.com"
+    orcid: "https://orcid.org/0009-0005-1784-7675"
+abstract: >-
+  Global four-phase fluctuation diagram, exact integer formulas, and limit laws
+  for the chromatic number of the dense random graphs G(n, p) and G(n, m) across
+  every fixed edge density p in (0, 1). Proves matching width and a Gaussian
+  central limit theorem across the entire feasible band, the exact saturated
+  round-up identity chi(G) = ceil((n - nu_a)/(a - 1)) = ceil(chi_f(G)) above
+  p = 1 - e^{-2}, the jammed-phase exact identity and Gaussian limit law in both
+  models, the Lambert-W tree-martingale CLT up to collision degree d_0 <= e, the
+  diverging-D wrap CLT, a universal fixed-d raw-L^2 graph lift for p > 1 - e^{-2},
+  critical-density and phase-boundary limit laws, and a two-sided bivariate
+  max-root limit law, exact integer saturation on positive quenched score, and
+  fixed-density Gaussian atom unfolding across the upper zero-score front on
+  A in (1/3, 1/2) and the logarithmic balanced hinge in both G(n, p) and every
+  deterministic edge slice G(n, m).
+keywords:
+  - random graphs
+  - chromatic number
+  - fractional chromatic number
+  - phase transitions
+  - central limit theorem
+  - independent set packing
+  - Lambert-W recursion
+  - equitable colouring
+  - bivariate max-root law
+  - Lean 4
+repository-code: "https://github.com/jameskurz-personal/chromatic-number-dense-random-graphs"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "The Chromatic Number of Dense Random Graphs: Packing Transitions and Exact Formulas"
+  version: "1.0.0"
+  url: "https://github.com/jameskurz-personal/chromatic-number-dense-random-graphs"
+  authors:
+    - family-names: "Kurz"
+      given-names: "James"
+      affiliation: "Independent Researcher"
+      email: "james.kurz@gmail.com"
+      orcid: "https://orcid.org/0009-0005-1784-7675"
+  year: 2026
